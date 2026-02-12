@@ -3,6 +3,72 @@ import com.microsoft.sqlserver.jdbc.SQLServerDataSource;
 import java.sql.*;
 import java.util.Scanner;
 
+//SQL
+
+//CREATE PROCEDURE sp_UnesiPolaznika
+//        @Ime NVARCHAR(100),
+//@Prezime NVARCHAR(100)
+//AS
+//        BEGIN
+//INSERT INTO Polaznik (Ime, Prezime)
+//VALUES (@Ime, @Prezime);
+//END;
+//GO
+//
+//CREATE PROCEDURE sp_UnesiProgram
+//        @Naziv NVARCHAR(100),
+//@CSVET INT
+//        AS
+//BEGIN
+//INSERT INTO ProgramObrazovanja (Naziv, CSVET)
+//VALUES (@Naziv, @CSVET);
+//END;
+//GO
+//
+//CREATE PROCEDURE sp_UpisiPolaznika
+//@IDPolaznik INT,
+//@IDProgramObrazovanja INT
+//        AS
+//BEGIN
+//INSERT INTO Upis (IDPolaznik, IDProgramObrazovanja)
+//VALUES (@IDPolaznik, @IDProgramObrazovanja);
+//END;
+//GO
+//
+//CREATE PROCEDURE sp_PrebaciPolaznika
+//@IDPolaznik INT,
+//@StariProgramID INT,
+//@NoviProgramID INT
+//        AS
+//BEGIN
+//UPDATE Upis
+//SET IDProgramObrazovanja = @NoviProgramID
+//        WHERE IDPolaznik = @IDPolaznik
+//AND IDProgramObrazovanja = @StariProgramID;
+//END;
+//GO
+//
+//CREATE PROCEDURE sp_IspisPoProgramu
+//@ProgramObrazovanjaID INT
+//AS
+//        BEGIN
+//SELECT
+//p.Ime,
+//p.Prezime,
+//pr.Naziv,
+//pr.CSVET
+//FROM Upis u
+//INNER JOIN Polaznik p
+//ON u.IDPolaznik = p.PolaznikID
+//INNER JOIN ProgramObrazovanja pr
+//ON u.IDProgramObrazovanja = pr.ProgramObrazovanjaID
+//WHERE pr.ProgramObrazovanjaID = @ProgramObrazovanjaID;
+//END;
+//GO
+
+
+
+
 public class Main {
 
     private static final Scanner scanner = new Scanner(System.in);
